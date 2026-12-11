@@ -56,13 +56,13 @@ On Windows (PowerShell):
 
 ```powershell
 $env:TEXINPUTS = ".;./mytexmf//;"
-latexmk -pdf axler-ladr-exercises.tex
+latexmk -pdf axler-ladr-solutions.tex
 ```
 
 On macOS or Linux:
 
 ```sh
-TEXINPUTS=".:./mytexmf//:" latexmk -pdf axler-ladr-exercises.tex
+TEXINPUTS=".:./mytexmf//:" latexmk -pdf axler-ladr-solutions.tex
 ```
 
 ## Commits for the manual
